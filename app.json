@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "MatchDay",
+    "slug": "matchday-mobile",
+    "version": "1.0.0",
+    "scheme": "matchday",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow MatchDay to use the camera for a temporary football photo preview.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "android": {
+      "package": "com.rami.matchday",
+      "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "bundleIdentifier": "com.rami.matchday",
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    }
+  }
+}
